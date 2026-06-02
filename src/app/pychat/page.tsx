@@ -13,8 +13,8 @@ export default function PyChat() {
     try {
       setIsLoading(true);
       setError("");
-      const response = await axios.post("NEXT_PUBLIC_BACKEND_URL/api/chatbot", { data: setin.data })
-      setReply(response.data.reply)
+      const response = await axios.post(`${process.env.NEXT_PUBLIC_BACKEND_URL}/api/chatbot`, { data: setin.data });
+      setReply(response.data.reply);
     } catch (error: any) {
       setError("COMMUNICATION_ERROR: Failed to retrieve clinical data.");
     } finally {

@@ -44,7 +44,7 @@ export default function HomePage() {
 
   const fetchHospitals = async (lat: number, lng: number) => {
     try {
-      const res = await axios.post("NEXT_PUBLIC_BACKEND_URL/api/nearest-hospital", {
+      const res = await axios.post(`${process.env.NEXT_PUBLIC_BACKEND_URL}/api/nearest-hospital`, {
         latitude: lat,
         longitude: lng
       });
