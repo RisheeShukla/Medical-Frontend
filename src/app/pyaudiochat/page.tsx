@@ -17,7 +17,7 @@ export default function AudioUpload() {
     try {
       const formData = new FormData();
       formData.append("file", file);
-      const response = await axios.post("https://fastapi-backend-4-ue78.onrender.com/api/voicebot", formData);
+      const response = await axios.post("NEXT_PUBLIC_BACKEND_URL/api/voicebot", formData);
       setResponseData(response.data);
     } catch (error: any) {
       console.error(error.message);
